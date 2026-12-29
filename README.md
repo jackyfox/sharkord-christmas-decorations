@@ -1,7 +1,7 @@
 # Christmas Decorations for Sharkord
 
 <p align="center">
-  <img src="assets/logo.png" width="96" alt="Christmas Decorations logo" />
+  <img width="1728" height="946" alt="image" src="https://github.com/user-attachments/assets/bc7476b1-a44b-4e6a-a74d-49708b29fbe3" />
 </p>
 
 Festive UI overlay for Sharkord (`v0.0.35`, Plugin SDK v3): falling snow, a top garland with twinkling lights, frosted screen corners, and Santa hats on avatars — with per-user settings so every member can turn effects on or off individually.
@@ -46,9 +46,7 @@ The build output is created under `dist/`:
 
 ## Install
 
-Copy `dist/christmas-decorations/` to your Sharkord plugins directory (for example, `/home/sharkord/.config/sharkord/plugins/christmas-decorations/`). The folder name must match the manifest `id` (`christmas-decorations`).
-
-Then enable **Christmas Decorations** in **Server Settings → Plugins**.
+Download latest release and upload it to **Server Settings → Plugins** then enable it.
 
 ## Notes
 
