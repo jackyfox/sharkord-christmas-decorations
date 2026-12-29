@@ -1,0 +1,10 @@
+{
+  "id": "christmas-decorations",
+  "name": "Christmas Decorations",
+  "author": "jackyfox",
+  "description": "Festive snow, garland, frost and Santa hats for Sharkord.",
+  "homepage": "https://github.com/jackyfox/sharkord-christmas-decorations",
+  "logo": "https://raw.githubusercontent.com/jackyfox/sharkord-christmas-decorations/main/assets/logo.png",
+  "sdkVersion": 3,
+  "version": "0.2.3"
+}

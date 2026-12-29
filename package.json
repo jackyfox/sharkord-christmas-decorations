@@ -1,0 +1,20 @@
+{
+  "name": "christmas-decorations",
+  "version": "0.2.3",
+  "module": "src/server/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "sharkord-plugin dev",
+    "build": "sharkord-plugin build",
+    "publish": "sharkord-plugin publish",
+    "setup": "bun scripts/setup.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.14"
+  },
+  "peerDependencies": {
+    "react": "^19",
+    "typescript": "^5"
+  }
+}
